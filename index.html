@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoMart - Home</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="Images/logo.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <img src="Images/logo.png" alt="EcoMart Logo" class="logo">
+        <div class="header-text">
+            <h1>EcoMart</h1>
+            <p>Sustainable Products for a Greener Tomorrow</p>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-center">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="research.html">Research</a>
+            <a href="about.html">About Us</a>
+        </div>
+        <button onclick="openCart()">🛒 Cart<span id="cartCount"></span></button>
+
+<div id="cartPopup" class="popup">
+    <div class="popup-box">
+        <h3>Your Cart</h3>
+        <div id="cartItems"></div>
+        <p id="cartTotal"></p>
+
+        <button onclick="clearCart()">Clear Cart</button>
+        <button onclick="closeCart()">Close</button>
+    </div>
+</div>
+
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="content-container">
+            <h2 style="text-align: center;">Welcome to EcoMart</h2>
+            <p><h4 style="text-align: center;">At EcoMart, we believe shopping should be sustainable, affordable, and inspiring. 
+                Our mission is to bring you eco-friendly products that fit seamlessly into your everyday life — from household essentials to lifestyle goods — 
+                all carefully chosen to reduce environmental impact without compromising quality.Together, we can make conscious choices that create a greener future. Explore, 
+                shop, and join the movement toward sustainability with EcoMart!</h4></p>
+<hr>
+            
+<!-- Featured Product Section -->
+<div>
+    <h3>Featured Product</h3>
+
+    <img src="Images/Bottle.png" height="300" width="300" alt="Bamboo Bottle">
+
+    <h4>Bamboo Bottle</h4>
+    <p>
+        This bottle is eco-friendly.  
+        You can use it again and again.  
+        It helps reduce plastic waste.
+    </p>
+
+    <p>Price: ₹180</p>
+
+    <a href="products.html">See all products</a>
+</div>
+
+<hr>
+
+<!-- Why Choose Eco-friendly Section -->
+<div>
+    <h3>Why choose eco-friendly?</h3>
+    <ul>
+        <li>Less plastic waste</li>
+        <li>Safe for nature</li>
+        <li>Good for health</li>
+        <li>Saves natural resources</li>
+        <li>Reduces pollution</li>
+        <li>Reusable and long lasting</li>
+        <li>Supports green living</li>
+        <li>Better for future generations</li>
+    </ul>
+</div>
+
+<hr>
+
+<!-- Extra Message Section -->
+<div>
+    <h3>Our Promise</h3>
+    <p>
+        We try to provide simple and affordable eco-friendly products.
+        Small changes can make a big difference.
+    </p>
+</div>
+
+
+</main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EcoMart. All rights reserved.<br>
+ Committed to sustainability and ethical business practices.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

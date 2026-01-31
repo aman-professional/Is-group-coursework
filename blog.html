@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoMart - Blog</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="Images/logo.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <img src="Images/logo.png" alt="EcoMart Logo" class="logo">
+        <div class="header-text">
+            <h1>EcoMart Blog</h1>
+            <p>Insights on Technology, Sustainability, and Daily Life</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-center">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="research.html">Research</a>
+            <a href="about.html">About Us</a>
+        </div>
+           <button onclick="openCart()">🛒 Cart<span id="cartCount"></span></button>
+
+<div id="cartPopup" class="popup">
+    <div class="popup-box">
+        <h3>Your Cart</h3>
+        <div id="cartItems"></div>
+        <p id="cartTotal"></p>
+
+        <button onclick="clearCart()">Clear Cart</button>
+        <button onclick="closeCart()">Close</button>
+    </div>
+</div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="blog-container">
+            <!-- About Technology Section -->
+            <section class="blog-section card">
+                <h2>About Technology</h2>
+                <p>Technology is the use of tools, machines, and software to make tasks easier and faster. It helps people solve problems in smart ways. 
+                    We use technology in schools, offices, hospitals, and homes. It has become a part of our daily routine. From mobile phones to computers,
+                     technology shapes how we live and work. It keeps changing and improving every day.</p>
+            </section>
+
+            <!-- Positive Impact Section -->
+            <section class="blog-section card">
+                <h2>Positive Impact of Technology</h2>
+                <p>Technology saves time and increases efficiency. It makes communication quick and simple. People can learn new skills online from anywhere. 
+                    It helps businesses grow and reach more customers. It also improves healthcare and education systems. Overall, it makes life more comfortable 
+                    and organized.</p>
+            </section>
+
+            <!-- Negative Impact Section -->
+            <section class="blog-section card">
+                <h2>Negative Impact of Technology</h2>
+                <p>Too much use of technology can cause addiction. It can affect physical and mental health. People may spend less time with family and friends. 
+                    It can also cause eye strain and lack of physical activity. Privacy and data security are also major concerns. Technology should be used in balance.</p>
+            </section>
+
+            <!-- How Technology Boosts Sustainable Product Sales Section -->
+            <section class="blog-section card" id="technology-sustainable">
+                <h2>How Technology Boosts Sustainable Product Sales</h2>
+                <p class="section-intro">Technology helps promote sustainable products through websites and social media. Online stores make eco-friendly products easy to find.
+                     Digital ads help spread awareness quickly. People can compare products and make better choices. Technology also helps brands show their environmental efforts. 
+                     This increases trust and interest in sustainable products.</p>
+                
+                <div class="subsection-grid">
+                    <!-- Why Choose Sustainable Products -->
+                    <div class="subsection-card">
+                        <h3>Why Choose Sustainable Products?</h3>
+                        <p>Sustainable products reduce harm to the environment. They use fewer resources and create less waste. They are safer for health and nature. 
+                            Choosing them supports a cleaner future.</p>
+                    </div>
+
+                    <!-- Sustainable Living Tips & Tricks -->
+                    <div class="subsection-card">
+                        <h3>Sustainable Living Tips & Tricks</h3>
+                        <p>Use reusable bags and bottles. Save electricity and water at home. Buy local and eco-friendly products. Small habits can make a big difference.</p>
+                    </div>
+
+                    <!-- Interviews with Sustainable Brands & Experts -->
+                    <div class="subsection-card">
+                        <h3>Interviews with Sustainable Brands & Experts</h3>
+                        <p>These interviews share real experiences and ideas. They help people understand sustainability better. Experts give useful advice and inspiration. 
+                            It builds trust in sustainable brands.</p>
+                    </div>
+
+                    <!-- News & Updates on Environmental Issues -->
+                    <div class="subsection-card">
+                        <h3>News & Updates on Environmental Issues</h3>
+                        <p>This section shares information about climate change and pollution. It keeps people aware of current problems. Knowing the facts helps people take action.
+                             Awareness leads to responsibility.</p>
+                    </div>
+
+                    <!-- Community Stories & Successes -->
+                    <div class="subsection-card">
+                        <h3>Community Stories & Successes</h3>
+                        <p>Community stories show real change. They inspire others to live sustainably. Success stories prove that small steps matter. 
+                            They encourage teamwork and responsibility.</p>
+                    </div>
+
+
+
+
+
+                    <div>
+
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- Overall Conclusion Page -->
+            <section class="blog-section card conclusion-section">
+                <h2>Overall Conclusion</h2>
+                <p>Technology can support sustainability if used wisely. It helps spread awareness and promote green products. Together, they can protect the environment. 
+                    This leads to a healthier and better future.</p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EcoMart. All rights reserved.<br>
+ Committed to sustainability and ethical business practices.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

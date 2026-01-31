@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoMart - About Us</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="Images/logo.ico">
+    <style>
+        /* Internal CSS for team section */
+        .team { background-color: #f0f0f0; padding: 10px; margin: 10px; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <img src="Images/logo.png" alt="EcoMart Logo" class="logo">
+        <div class="header-text">
+            <h1>About EcoMart Team</h1>
+            <p>Meet the students behind EcoMart</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-center">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="research.html">Research</a>
+            <a href="about.html">About Us</a>
+        </div>
+           <button onclick="openCart()">🛒 Cart<span id="cartCount"></span></button>
+
+<div id="cartPopup" class="popup">
+    <div class="popup-box">
+        <h3>Your Cart</h3>
+        <div id="cartItems"></div>
+        <p id="cartTotal"></p>
+
+        <button onclick="clearCart()">Clear Cart</button>
+        <button onclick="closeCart()">Close</button>
+    </div>
+</div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="team">
+    <div class="member-content">
+        <div class="info">
+            <h2>Member 1</h2>
+            <p>Name: Sankalpa Raj Shakya</p>
+            <p>Skills: HTML, Wireframe</p>
+            <p>Education: BIT 1st Year "C5"</p>
+        </div>
+
+        <img src="Images/sankalpa.png" alt="Sankalpa" style="width:170px; height:200px; border-radius:50%;">
+
+    </div>
+</div>
+
+<div class="team">
+    <div class="member-content">
+        <div class="info">
+            <h2>Member 2</h2>
+            <p>Name: Aman Bhattarai</p>
+            <p>Skills: HTML, JavaScript</p>
+            <p>Education: BIT 1st Year "C5"</p>
+        </div>
+
+        <img src="Images/aman.png" alt="Aman" style="width:170px; height:200px; border-radius:50%;">
+    </div>
+</div>
+
+<div class="team">
+    <div class="member-content">
+        <div class="info">
+            <h2>Member 3</h2>
+            <p>Name: Anubhav Lamichhane</p>
+            <p>Skills: Research, Wireframe</p>
+            <p>Education: BIT 1st Year "C5"</p>
+        </div>
+
+        <img src="Images/anubhav.png" alt="Anubhav" style="width:170px; height:200px; border-radius:50%;">
+    </div>
+</div>
+
+<div class="team">
+    <div class="member-content">
+        <div class="info">
+            <h2>Member 4</h2>
+            <p>Name: Rozan Baniya</p>
+            <p>Skills: Documentation, Javascript</p>
+            <p>Education: BIT 1st Year "C5"</p>
+        </div>
+
+        <img src="Images/rozan.png" alt="Rozan" style="width:170px; height:200px; border-radius:50%;">
+    </div>
+</div>
+
+<div class="team">
+    <div class="member-content">
+        <div class="info">
+            <h2>Member 5</h2>
+            <p>Name: Bijay Shrestha</p>
+            <p>Skills: CSS</p>
+            <p>Education: BIT 1st Year "C5"</p>
+        </div>
+
+        <img src="Images/bijay.png" alt="Bijay" style="width:170px; height:200px; border-radius:50%;">
+    </div>
+</div>
+
+
+        <!-- Contact Us Section -->
+        <section class="contact-section">
+            <h2>Contact Us</h2>
+            <p>Have questions about EcoMart? Get in touch with our team!</p>
+            
+            <!-- Contact form with name and email fields -->
+            <form onsubmit="return validateForm()" class="contact-form">
+                <!-- Name input field -->
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                
+                <!-- Email input field -->
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                
+                <!-- Submit button -->
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EcoMart. All rights reserved.<br>
+ Committed to sustainability and ethical business practices.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

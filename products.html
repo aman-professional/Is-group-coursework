@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoMart - Products</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="Images/logo.ico">
+    <style>
+        .sorting-section {
+            margin: 20px 0;
+        }
+        .sort-btn {
+            padding: 10px 15px;
+            margin-right: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        .sort-btn-primary {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .product-grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .product {
+            border: 1px solid #ddd;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+        }
+        .product img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Images/logo.png" alt="EcoMart Logo" class="logo">
+        <div class="header-text">
+            <h1>Our Products</h1>
+            <p>Sustainable and Eco-Friendly Items for Every Lifestyle</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-center">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="blog.html">Blog</a>
+            <a href="research.html">Research</a>
+            <a href="about.html">About Us</a>
+        </div>
+
+        <button onclick="openCart()">🛒 Cart<span id="cartCount"></span></button>
+
+<div id="cartPopup" class="popup">
+    <div class="popup-box">
+        <h3>Your Cart</h3>
+        <div id="cartItems"></div>
+        <p id="cartTotal"></p>
+
+        <button onclick="clearCart()">Clear Cart</button>
+        <button onclick="closeCart()">Close</button>
+    </div>
+</div>
+
+    </nav>
+
+    <main>
+        <h2>Our Eco-Friendly Products</h2>
+        
+        <!-- Sorting Section -->
+        <section class="sorting-section">
+            <label><b>Sort Products by Price:</b></label>
+            <button onclick="sortByLowToHigh()" class="sort-btn sort-btn-primary">Low to High</button>
+            <button onclick="sortByHighToLow()" class="sort-btn sort-btn-primary">High to Low</button>
+        </section>
+        
+        <div id="productContainer" class="product-grid">
+            <!-- Product 1 -->
+            <div class="product" data-price="150">
+                <img  style="width: 300px; height: 300px;"src="Images/Bag.png" alt="Eco Bag">
+                <h3>Eco Bag</h3>
+                <p><del>रु200</del> <b>रु150</b></p>
+                <p><h4>A durable, bulk pack of high-capacity reusable bags designed to replace single-use plastics for all your grocery needs.</h4></p>
+                <button onclick="addToCart('Eco Bag', 150)" class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product" data-price="180">
+                <img style="width: 300px; height: 300px;" src="Images/Bottle.png" alt="Bamboo Bottle">
+                <h3>Bamboo Bottle</h3>
+                <p><del>रु250</del> <b>रु180</b></p>
+                <p><h4>A sleek, minimalist water bottle featuring a natural bamboo exterior for a stylish and sustainable hydration experience..</h4></p>
+                <button onclick="addToCart('Bamboo Bottle', 180)" class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product" data-price="222">
+                <img style="width: 300px; height: 300px;" src="Images/Soap.png" alt="Soap">
+                <h3>Soap</h3>
+                <p><del>रु300</del> <b>रु222</b></p>
+                <p><h4>Handcrafted bars made from 100% natural ingredients, offering a chemical-free and gentle cleanse for eco-conscious skincare.</h4></p>
+                <button onclick="addToCart('Soap', 222)" class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            
+            <!-- product  4 --> 
+            <div class="product" data-price="100">
+                <img style="width: 300px; height: 300px;" src="Images/Brush.png" alt="Brush">
+                <h3>Brush</h3>
+                <p><del>रु150</del> <b>रु100</b></p>
+                <p><h4>Ergonomic grooming essentials crafted from renewable wood, providing a biodegradable and antimicrobial alternative to plastic brushes.</h4></p>
+                <button onclick="addToCart('Brush', 100)" class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            <!-- product  5 --> 
+            <div class="product" data-price="1000">
+                <img style="width: 300px; height: 300px;" src="Images/Sun-Glasses.png" alt="Sun-Glasses">
+                <h3>Sun-Glasses</h3>
+                <p><del>रु1200</del> <b>रु1000</b></p>
+                <p><h4>Premium eyewear featuring lightweight wood frames and a matching protective case for a unique, earth-friendly fashion statement.</h4></p>
+                <button onclick="addToCart('Sun-Glasses', 1000)" class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <!-- product  6 --> 
+            <div class="product" data-price="100">
+                <img style="width: 300px; height: 300px;" src="Images/Pencil.png" alt="Pencil">
+                <h3>Pencil</h3>
+                <p><del>रु120</del> <b>रु100</b></p>
+                <p><h4>Long-lasting writing instruments built with bamboo casings, designed to minimize waste for students and professionals alike.</h4></p>
+                <button onclick="addToCart('Pencil', 100)" class="add-to-cart-btn">Add to Cart</button>
+            </div>
+ 
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EcoMart. All rights reserved.<br>
+ Committed to sustainability and ethical business practices.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
